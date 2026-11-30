@@ -3,8 +3,8 @@ return {
         "neovim/nvim-lspconfig",
         event = { "BufReadPre", "BufNewFile" },
         dependencies = {
-            "mason.nvim",
-            { "mason-org/mason-lspconfig.nvim", config = function() end },
+            -- "mason.nvim",
+            -- { "mason-org/mason-lspconfig.nvim", config = function() end },
         },
         config = function()
             local lsp = vim.lsp
@@ -44,7 +44,6 @@ return {
                 "gopls",
                 "clangd",
                 "lua_ls",
-                "zls",
                 "rust_analyzer"
             }
             for _, s in ipairs(enabled_servers) do
